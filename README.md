@@ -216,3 +216,11 @@ Most languages have sensible defaults thanks to Neovim's built-in queries, so I'
 ## Extras
 
 Extra color configs for [WezTerm](https://wezterm.org/), [Ghostty](https://ghostty.org/), [Lazygit](https://github.com/jesseduffield/lazygit), [fzf](https://github.com/junegunn/fzf) and others can be found in [extras](extras/). To use them, refer to their respective documentation.
+
+## Ports
+
+Koda is also available on other platforms, thanks to the community:
+
+- [Zed](https://github.com/markosnarinian/koda-zed)
+- [VS Code](https://marketplace.visualstudio.com/items?itemName=davellen.koda-theme-vscode)
+- [Omarchy](https://omarchytheme.com/themes/koda/)
